@@ -19,6 +19,9 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     ios: {
         supportsTablet: true,
     },
+    android: {
+        package: 'com.whatthedecafe.volunteam',
+    },
     web: {
         favicon: './assets/favicon.png',
     },
@@ -33,7 +36,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     ],
     extra: {
         eas: {
-            projectId: '954f3b8e-1155-4f8f-8601-a2b3126da39e',
+            projectId: '47252269-2541-47ac-922b-c868c29632f2',
         },
         IMGBB_API_KEY: process.env.IMGBB_API_KEY,
     },
